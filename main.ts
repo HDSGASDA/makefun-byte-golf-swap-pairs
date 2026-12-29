@@ -1,3 +1,3 @@
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
-const name = readdirSync('/input')[0];
+const name = readdirSync('/input')[0]
 writeFileSync('/output/' + name.slice(0, -2) + 'out', readFileSync('/input/' + name, 'utf8').replace(/([^\n])([^\n])/gu, '$2$1'));
